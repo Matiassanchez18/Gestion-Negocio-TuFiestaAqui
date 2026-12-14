@@ -1,7 +1,7 @@
 
 function Tabla() {
   return (
-    <div className="relative overflow-x-auto bg-white shadow-sm rounded-xl border border-gray-200 p-3 mt-6">
+    <div className="relative overflow-x-auto bg-white shadow-sm rounded-xl border border-gray-200 p-3 mt-6 w-200">
       <table className="w-full text-sm text-left text-gray-600">
         <thead className="bg-[#FFF8EF] text-gray-700 border-b border-gray-200">
           <tr>

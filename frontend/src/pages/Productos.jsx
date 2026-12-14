@@ -1,4 +1,5 @@
 import Tabla from "../components/Tabla";
+import DetalleProductos from "../components/DetalleProductos";
 
 function Productos() {
   return (
@@ -69,17 +70,18 @@ function Productos() {
 
           <button
             type="button"
-            className="bg-[oklch(66.6%_0.179_58.318)] text-white px-5 py-3 rounded-xl font-semibold hover:opacity-90 transition"
+            className="bg-[#C2410C] text-white px-5 py-3 rounded-xl font-semibold hover:opacity-90 transition"
           >
-            + Agregar producto
+            Agregar producto
           </button>
         </div>
 
         <div className="mt-8"></div>
       </section>
 
-      <section>
-<Tabla></Tabla>
+      <section className="flex gap-40">
+        <Tabla></Tabla>
+        <DetalleProductos></DetalleProductos>
       </section>
     </div>
   );
