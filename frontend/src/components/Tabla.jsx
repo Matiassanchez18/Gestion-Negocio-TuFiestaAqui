@@ -6,19 +6,17 @@ function Tabla() {
         <thead className="bg-[#FFF8EF] text-gray-700 border-b border-gray-200">
           <tr>
             <th className="px-6 py-4 font-semibold">Producto</th>
-            <th className="px-6 py-4 font-semibold">Color</th>
+            <th className="px-6 py-4 font-semibold">Linea</th>
             <th className="px-6 py-4 font-semibold">Categoría</th>
             <th className="px-6 py-4 font-semibold">Precio</th>
+            <th className="px-6 py-4 font-semibold">Presentacion</th>
+            <th className="px-6 py-4 font-semibold">Estado</th>
           </tr>
         </thead>
 
         <tbody className="divide-y divide-gray-100">
           {[
-            { nombre: 'Apple MacBook Pro 17"', color: "Silver", categoria: "Laptop", precio: "$2999" },
-            { nombre: "Microsoft Surface Pro", color: "White", categoria: "Laptop PC", precio: "$1999" },
-            { nombre: "Magic Mouse 2", color: "Black", categoria: "Accessories", precio: "$99" },
-            { nombre: "Google Pixel Phone", color: "Gray", categoria: "Phone", precio: "$799" },
-            { nombre: "Apple Watch 5", color: "Red", categoria: "Wearables", precio: "$999" },
+            { nombre: 'Barfy Gruesas 69grs"', linea: "Barfy", categoria: "Hamburgesa", precio: "$20.0000", Presentaciones:"X18-X72", Estado:"Activo"},
           ].map((producto, index) => (
             <tr
               key={index}
@@ -27,10 +25,16 @@ function Tabla() {
               <th className="px-6 py-4 font-semibold text-gray-800 whitespace-nowrap">
                 {producto.nombre}
               </th>
-              <td className="px-6 py-4">{producto.color}</td>
+              <td className="px-6 py-4">{producto.linea}</td>
               <td className="px-6 py-4">{producto.categoria}</td>
               <td className="px-6 py-4 font-semibold text-gray-800">
                 {producto.precio}
+              </td>
+              <td className="px-6 py-4 font-semibold text-gray-800">
+                {producto.Presentaciones}
+              </td>
+              <td className="px-6 py-4 font-semibold text-gray-800">
+                {producto.Estado}
               </td>
             </tr>
           ))}
