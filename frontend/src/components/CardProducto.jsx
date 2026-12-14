@@ -4,7 +4,7 @@ function CardProducto() {
   return (
     <div>
       <section>
-        <div className="bg-white w-full p-6 rounded-xl shadow-md">
+       <div className="bg-white w-full p-4 rounded-xl shadow-md">
           <h3 className="text-xl font-bold mb-6">Barfy Gruesa 69grs</h3>
 
           <form>
