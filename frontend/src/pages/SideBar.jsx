@@ -4,7 +4,7 @@ import { NavLink } from "react-router-dom";
 const opciones = [
   { nombre: "Dashboard", ruta: "/", icono: "dashboard" },
   { nombre: "Nueva venta", ruta: "/NuevaVenta", icono: "venta" },
-  { nombre: "Productos", ruta: "/productos", icono: "productos" },
+  { nombre: "Productos", ruta: "/Productos", icono: "productos" },
   { nombre: "Carta", ruta: "/carta", icono: "carta" },
   { nombre: "Estadísticas", ruta: "/estadisticas", icono: "estadisticas" },
   { nombre: "Stock", ruta: "/stock", icono: "stock" },
