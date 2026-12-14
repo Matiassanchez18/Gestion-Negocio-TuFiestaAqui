@@ -34,3 +34,9 @@
     border-color: #a9380b;
     color: white;
 }
+
+.Btn:hover{
+    cursor: pointer;
+    background:  #d13f05;
+    color:white;
+}

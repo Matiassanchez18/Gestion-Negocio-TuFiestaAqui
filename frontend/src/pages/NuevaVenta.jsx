@@ -12,7 +12,7 @@ function NuevaVenta() {
         </p>
 
         <div className="mt-5">
-          <ul className="flex flex-wrap items-center justify-center gap-3">
+          <ul className="flex flex-wrap items-center  gap-3">
             <li>
               <a href="#" className="categoria categoria-activa">
                 Combos
@@ -39,10 +39,11 @@ function NuevaVenta() {
               </a>
             </li>
           </ul>
+          <div className="ms-2 mt-10">
+            <ProductoNuevaVenta></ProductoNuevaVenta>
+          </div>
         </div>
-        <ProductoNuevaVenta></ProductoNuevaVenta>
-      </section>
-      <section className="mt-25 "> 
+        <div></div>
       </section>
     </div>
   );
