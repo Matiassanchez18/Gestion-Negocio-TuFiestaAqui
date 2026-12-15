@@ -1,4 +1,5 @@
 import StockRegistro from "../components/StockRegistro";
+import TablaStock from "../components/TablaStock";
 
 function Stock() {
   return (
@@ -11,6 +12,7 @@ function Stock() {
         </p>
 
         <StockRegistro></StockRegistro>
+        <TablaStock></TablaStock>
       </div>
     </div>
   );
