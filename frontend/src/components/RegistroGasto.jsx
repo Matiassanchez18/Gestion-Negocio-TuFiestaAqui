@@ -1,7 +1,7 @@
 function RegistroGasto() {
   return (
     <div>
-      <div className="bg-white p-5 rounded-xl shadow-sm border border-gray-200">
+      <div className="bg-white mt-5 p-5 rounded-xl shadow-sm border border-gray-200">
         <h2 className="font-bold text-xl text-gray-800 mb-1">
           Registrar gasto
         </h2>
@@ -11,7 +11,6 @@ function RegistroGasto() {
         </p>
 
         <form>
-          {/* Concepto */}
           <div className="mb-5">
             <label
               htmlFor="concepto"
@@ -29,7 +28,6 @@ function RegistroGasto() {
             />
           </div>
 
-          {/* Monto */}
           <div className="mb-5">
             <label
               htmlFor="monto"
@@ -48,7 +46,6 @@ function RegistroGasto() {
             />
           </div>
 
-          {/* Tipo */}
           <div className="mb-5">
             <label
               htmlFor="tipo"
