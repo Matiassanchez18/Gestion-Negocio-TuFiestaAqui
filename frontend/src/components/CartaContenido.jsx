@@ -1,7 +1,7 @@
 
 function CartaContenido() {
   return (
-    <div className="p-8">
+    <div className="p-8 bg-white w-300 h-full">
       <h2 className="text-4xl font-bold text-[#C2410C] text-center">
         Tu fiesta aquí
       </h2>
