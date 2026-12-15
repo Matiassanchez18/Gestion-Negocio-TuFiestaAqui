@@ -3,6 +3,7 @@ import Dashboard from "./pages/Dashboard";
 import Layout from "./components/Layout";
 import NuevaVenta from "./pages/NuevaVenta"
 import Productos from "./pages/Productos";
+import Carta from "./pages/Carta";
 import "./App.css";
 
 function App() {
@@ -13,6 +14,7 @@ function App() {
           <Route path="/" element={<Dashboard />} />
           <Route path="/NuevaVenta" element={<NuevaVenta />} />
           <Route path="/Productos" element={<Productos/>}></Route>
+          <Route path="/Carta" element={<Carta/>}></Route>
         </Route>
       </Routes>
     </BrowserRouter>
