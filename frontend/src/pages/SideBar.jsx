@@ -8,7 +8,7 @@ const opciones = [
   { nombre: "Carta", ruta: "/carta", icono: "carta" },
   { nombre: "Estadísticas", ruta: "/estadisticas", icono: "estadisticas" },
   { nombre: "Stock", ruta: "/Stock", icono: "stock" },
-  { nombre: "Caja y gastos", ruta: "/caja", icono: "caja" },
+  { nombre: "Caja y gastos", ruta: "/Caja", icono: "caja" },
   { nombre: "Calculadora", ruta: "/calculadora", icono: "calculadora" },
   { nombre: "Usuarios", ruta: "/usuarios", icono: "usuarios" },
 ];
