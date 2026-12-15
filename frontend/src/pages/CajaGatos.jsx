@@ -1,4 +1,6 @@
 import ContenidoCajas from "../components/ContenidoCaja";
+import GastosDiarios from "../components/GastosDiarios";
+import RegistroGasto from "../components/RegistroGasto";
 
 function CajaGastos() {
   return (
@@ -10,6 +12,8 @@ function CajaGastos() {
         </p>
         
             <ContenidoCajas></ContenidoCajas>
+            <GastosDiarios></GastosDiarios>
+            <RegistroGasto></RegistroGasto>
         <div>
         </div>
       </div>
