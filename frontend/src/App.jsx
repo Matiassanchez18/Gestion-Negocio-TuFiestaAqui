@@ -4,6 +4,7 @@ import Layout from "./components/Layout";
 import NuevaVenta from "./pages/NuevaVenta"
 import Productos from "./pages/Productos";
 import Carta from "./pages/Carta";
+import Stock from "./pages/Stock";
 import "./App.css";
 
 function App() {
@@ -15,6 +16,7 @@ function App() {
           <Route path="/NuevaVenta" element={<NuevaVenta />} />
           <Route path="/Productos" element={<Productos/>}></Route>
           <Route path="/Carta" element={<Carta/>}></Route>
+          <Route path="/Stock" element={<Stock/>}></Route>
         </Route>
       </Routes>
     </BrowserRouter>
