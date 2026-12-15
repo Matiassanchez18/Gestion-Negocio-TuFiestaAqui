@@ -1,3 +1,4 @@
+import ManejoStock from "../components/ManejoStock";
 import StockRegistro from "../components/StockRegistro";
 import TablaStock from "../components/TablaStock";
 
@@ -12,7 +13,10 @@ function Stock() {
         </p>
 
         <StockRegistro></StockRegistro>
-        <TablaStock></TablaStock>
+        <div className="flex gap-30 mt-15">
+          <TablaStock></TablaStock>
+          <ManejoStock></ManejoStock>
+        </div>
       </div>
     </div>
   );

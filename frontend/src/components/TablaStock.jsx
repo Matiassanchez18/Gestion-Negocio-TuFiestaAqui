@@ -1,7 +1,7 @@
 
 function TablaStock() {
   return (
-    <div className="bg-white rounded-xl border border-gray-200 shadow-sm mt-6 overflow-hidden">
+    <div className="bg-white w-300 rounded-xl border border-gray-200 shadow-sm mt-6 overflow-hidden">
 
       <div className="p-5 border-b border-gray-200">
         <h2 className="text-lg font-bold text-gray-800">
